@@ -27,3 +27,4 @@ Esta carpeta es la web completa: páginas, imágenes y tipografías. No necesita
 
 ## 5. Actualizar la web más adelante
 Pide los cambios a Claude, que te dará los archivos nuevos. En GitHub, «Add file» → «Upload files», arrástralos (sustituyen a los antiguos) y «Commit changes». Netlify actualiza la web sola en un par de minutos.
+Formularios activados
